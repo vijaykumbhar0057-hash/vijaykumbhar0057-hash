@@ -3,7 +3,7 @@
 
 **MBA Finance | Financial Modelling & Valuation | Credit Risk & Banking Analytics**
 
-I am a postgraduate management student at Welingkar Institute of Management with a background in mechanical engineering. My interests include corporate finance, equity research, credit analysis, investment banking and financial risk management. I use financial models, data analysis and dashboards to translate financial information into clear, evidence-based insights.
+I am a postgraduate management student at Welingkar Institute of Management with a background in Bsc(Hons) Agriculture. My interests include corporate finance, equity research, credit analysis, investment banking and financial risk management. I use financial models, data analysis and dashboards to translate financial information into clear, evidence-based insights.
 
 ## Technical toolkit
 
@@ -67,6 +67,24 @@ FIN360 AI is an educational finance and analytics portfolio that connects Excel-
 [![Module 2 — Power BI explainability and validation](https://raw.githubusercontent.com/vijaykumbhar0057-hash/FIN360-AI-Credit-Risk/main/docs/screenshots/machine-learning.png)](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Credit-Risk)
 
 *Actual Power BI report export. The historical datasets have distinct targets and populations; their AUC values are not directly comparable. No actual corporate PD or loan approval is produced.*
+
+
+### 03 | Asset Management & Portfolio Risk
+
+[Explore Module 3 →](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Asset-Management)
+
+- Portfolio optimisation, 41-point efficient frontier, risk parity and covariance shrinkage.
+- CAPM, risk-adjusted returns, VaR, Expected Shortfall and stress testing.
+- Historical UTI fund/ETF factsheet comparison, 16-month walk-forward strategy research, and exploratory ridge regression.
+- 91 pipeline checks, 73 automated tests and 960 workbook reconciliations passed in the installed research package. The ridge model did not outperform its zero-return prediction baseline.
+
+*Historical academic research, not investment recommendations. The model uses 28 monthly observations and illustrative financial assumptions.*
+
+[![Module 3 — Power BI portfolio optimisation](https://raw.githubusercontent.com/vijaykumbhar0057-hash/FIN360-AI-Asset-Management/main/docs/screenshots/powerbi.png)](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Asset-Management)
+
+*Actual Power BI report export. The image becomes publicly visible after the project repository is made public.*
+
+
 
 ## Finance and analytics focus
 
