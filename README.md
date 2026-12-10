@@ -1,16 +1,96 @@
-## Hi there 👋
 
-<!--
-**vijaykumbhar0057-hash/vijaykumbhar0057-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Vijay Kumbhar
 
-Here are some ideas to get you started:
+**MBA Finance | Financial Modelling & Valuation | Credit Risk & Banking Analytics**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a postgraduate management student at Welingkar Institute of Management with a background in mechanical engineering. My interests include corporate finance, equity research, credit analysis, investment banking and financial risk management. I use financial models, data analysis and dashboards to translate financial information into clear, evidence-based insights.
+
+## Technical toolkit
+
+![Excel](https://img.shields.io/badge/Excel-Financial%20Modelling-217346)
+![Python](https://img.shields.io/badge/Python-Analytics-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-SQLite-003B57)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-F2C811?logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-Applications-FF4B4B?logo=streamlit&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-Machine%20Learning-F7931E)
+
+## Featured portfolio | FIN360 AI
+
+FIN360 AI is an educational finance and analytics portfolio that connects Excel-based financial models with Python, SQL, Power BI and Streamlit. The two modules cover investment analysis and credit risk research.
+
+### 01 | Financial Intelligence, Valuation & Transaction Advisory
+
+[Explore Module 1 →](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Financial-Valuation)
+
+**Case study:** Mahindra & Mahindra | Retrospective valuation reference: 30 September 2026
+
+- Financial statement analysis, ratio analysis and scenario-based forecasting
+- WACC, discounted cash flow, sum-of-the-parts and comparable valuation
+- Monte Carlo simulation and sensitivity analysis
+- Hypothetical M&A accretion/dilution, LBO and covenant analysis
+- Financial reconciliation, SQL reporting and interactive dashboards
+
+| Selected model outputs | Result |
+| :--- | ---: |
+| Financial reconciliation checks passed | 227 / 227 |
+| Monte Carlo simulation draws | 10,000 |
+| Base DCF-SOTP estimate | INR 2,249.90 per share |
+| Probability-weighted DCF-SOTP estimate | INR 2,288.82 per share |
+| Hypothetical base LBO IRR | 14.27% |
+| Hypothetical base LBO MOIC | 1.82x |
+
+[![Module 1 — Power BI valuation overview](https://raw.githubusercontent.com/vijaykumbhar0057-hash/FIN360-AI-Financial-Valuation/main/docs/screenshots/powerbi.png)](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Financial-Valuation)
+
+*Actual Power BI report export. Valuation and transaction outputs are educational model estimates, not current price targets or investment advice.*
+
+### 02 | Credit Risk Management & Digital Lending
+
+[Explore Module 2 →](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Credit-Risk)
+
+**Corporate case study:** Automotive Axles | Historical retail research: UCI Taiwan credit card and South German Credit datasets
+
+- Corporate financial risk assessment, credit scorecards and simulated underwriting
+- PD, LGD, EAD and expected credit loss frameworks
+- Basel III concepts, risk-weighted assets, capital and risk-adjusted returns
+- Portfolio monitoring, stress testing and early warning indicators
+- Historical machine-learning research, model validation and SHAP explainability
+- Simulated lending workflows and audit controls
+
+| Selected research outputs | Result |
+| :--- | ---: |
+| Genuine UCI validation checks passed | 59 / 59 |
+| Historical datasets | 2 |
+| Model variants | 6 |
+| Taiwan calibrated model — test AUC | 0.7656 |
+| South German development-selected random forest — test AUC | 0.7681 |
+
+[![Module 2 — Power BI explainability and validation](https://raw.githubusercontent.com/vijaykumbhar0057-hash/FIN360-AI-Credit-Risk/main/docs/screenshots/machine-learning.png)](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Credit-Risk)
+
+*Actual Power BI report export. The historical datasets have distinct targets and populations; their AUC values are not directly comparable. No actual corporate PD or loan approval is produced.*
+
+## Finance and analytics focus
+
+| Finance | Analytics & implementation |
+| :--- | :--- |
+| Financial statement and ratio analysis | Excel modelling and reconciliation |
+| DCF, SOTP and comparable valuation | Python analytics and simulation |
+| M&A and LBO fundamentals | SQLite and SQL reporting |
+| Credit appraisal and risk management | Power BI and Streamlit dashboards |
+| Expected loss and capital concepts | Machine learning and explainability |
+
+## Research standards & limitations
+
+- Historical reported data, forecasts, hypothetical transaction assumptions and synthetic portfolio inputs are distinguished in the project documentation.
+- The repositories are source-code and documentation portfolios; complete local execution requires the separately retained input workbooks, data and generated model artifacts.
+- Validation counts are reported by the project dashboards; passing these checks does not establish regulatory compliance, external audit assurance or suitability for production use.
+- Projects are educational research and not investment recommendations, credit decisions or commercial banking systems.
+
+## Career interests
+
+Corporate Finance · Equity Research · Valuation & Advisory · Credit Analysis · Banking & Risk Management · Financial Analytics
+
+[View my GitHub repositories](https://github.com/vijaykumbhar0057-hash?tab=repositories)
+
+
+
+
