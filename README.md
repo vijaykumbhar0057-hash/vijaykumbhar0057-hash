@@ -85,6 +85,18 @@ FIN360 AI is an educational finance and analytics portfolio that connects Excel-
 *Actual Power BI report export. The image becomes publicly visible after the project repository is made public.*
 
 
+## Module 4 — Treasury, Forex, Derivatives & ALM
+
+A treasury research workflow using 42 historical USD/INR monthly averages and explicitly hypothetical treasury positions. Includes cash forecasting, FX exposure and hedging, forwards, futures, currency options and Greeks, swaps, bond duration and DV01, ALM, NII/EVE sensitivity and market-risk stress testing.
+
+- Excel, Python, SQLite, SQL and eight native Power BI report pages.
+- 44/44 implementation checks passed in the exported report.
+- Educational modelling, not executable trading quotes or regulatory reporting.
+
+[Explore Module 4](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Treasury-Forex-ALM)
+
+
+
 
 ## Finance and analytics focus
 
