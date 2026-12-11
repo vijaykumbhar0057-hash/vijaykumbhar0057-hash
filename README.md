@@ -96,6 +96,26 @@ A treasury research workflow using 42 historical USD/INR monthly averages and ex
 [Explore Module 4](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Treasury-Forex-ALM)
 
 
+## FIN360 AI — Module 05 | Financial Planning & Analysis
+
+[View Project Repository](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Financial-Planning-Analysis)
+
+An academic FP&A case study on Coromandel International, connecting my B.Sc. (Hons.) Agriculture background with corporate finance and financial analytics.
+
+- Historical financial performance and profitability analysis.
+- Driver-based budgeting and rolling forecasts.
+- Budget versus actual variance and EBITDA reconciliation.
+- Management accounting and contribution analysis.
+- Working capital and cost optimisation.
+- Capital budgeting and investment feasibility.
+- Ten Power BI report pages and 51 successful financial validation checks.
+
+**Tools:** Excel | Python | SQL | SQLite | Power BI
+
+**Research scope:** Public financial disclosures combined with explicitly illustrative planning assumptions.
+
+
+
 
 
 ## Finance and analytics focus
