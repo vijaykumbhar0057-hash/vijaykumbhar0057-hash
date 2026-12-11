@@ -135,6 +135,24 @@ An independent academic case study of Coromandel International's acquisition of 
 **Research scope:** Public financial disclosures combined with explicitly hypothetical transaction scenarios. Not an actual advisory engagement.
 
 
+## FIN360 AI — Module 07 | Wealth Management & Financial Planning
+
+[View Project Repository](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Wealth-Management)
+
+An independent academic wealth-planning case study of a fictional household with seasonal agricultural income, connecting my B.Sc. (Hons.) Agriculture background with postgraduate finance studies.
+
+- Investor risk profiling, cash-flow analysis and emergency reserves.
+- Goal-based planning, SIP, SWP, STP and retirement modelling.
+- Asset allocation, rebalancing and historical mutual fund research.
+- Illustrative tax and insurance-needs calculations.
+- Monte Carlo simulation, affordability gaps and suitability analysis.
+- Eleven actual Power BI report pages and 86 successful model checks.
+
+**Tools:** Excel | Python | SQL | SQLite | Power BI
+
+**Research scope:** Historical published observations and hypothetical household assumptions; not personal investment advice or a real client engagement.
+
+
 
 
 
