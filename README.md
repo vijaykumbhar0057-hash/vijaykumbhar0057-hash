@@ -154,6 +154,25 @@ An independent academic wealth-planning case study of a fictional household with
 
 
 
+## FIN360 AI — Module 08 | Accounting, Audit & Fraud Analytics
+
+[View Project Repository](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Accounting-Audit-Fraud)
+
+An independent academic project connecting my B.Sc. (Hons.) Agriculture background with financial accounting, internal audit and financial controls.
+
+- Historical NACL Industries financial disclosure analysis and earnings-quality screening.
+- Synthetic accounting workflow covering 932 journal entries, general ledger, trial balance and financial statements.
+- Procure-to-pay and order-to-cash control testing.
+- Financial reconciliation, selected Ind AS concepts and audit sampling.
+- Benford's Law and machine-learning anomaly detection.
+- Comparative evaluation of K-means and rule-based controls.
+- Ten actual Power BI report pages and 960 successful implementation checks.
+
+**Tools:** Excel | Python | SQL | SQLite | Power BI
+
+**Research scope:** Public financial disclosures and synthetic accounting transactions. Control exceptions are not confirmed fraud cases, and the project does not represent an actual audit engagement.
+
+
 
 
 
