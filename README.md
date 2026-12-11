@@ -115,6 +115,27 @@ An academic FP&A case study on Coromandel International, connecting my B.Sc. (Ho
 **Research scope:** Public financial disclosures combined with explicitly illustrative planning assumptions.
 
 
+## FIN360 AI — Module 06 | Investment Banking & Transaction Advisory
+
+[View Project Repository](https://github.com/vijaykumbhar0057-hash/FIN360-AI-Transaction-Advisory)
+
+An independent academic case study of Coromandel International's acquisition of NACL Industries and Advance Agrolife's IPO, connecting my B.Sc. (Hons.) Agriculture background with postgraduate finance studies.
+
+- Financial due diligence screening and quality of earnings analysis.
+- Normalised EBITDA, net debt and working capital adjustments.
+- Purchase price allocation and goodwill reconciliation.
+- Enterprise-to-equity valuation and M&A financing.
+- EPS accretion and dilution analysis.
+- IPO valuation and equity issuance analysis.
+- Leveraged buyout modelling and return sensitivity.
+- Ten actual Power BI report pages and 55 successful financial model checks.
+
+**Tools:** Excel | Python | SQL | SQLite | Power BI
+
+**Research scope:** Public financial disclosures combined with explicitly hypothetical transaction scenarios. Not an actual advisory engagement.
+
+
+
 
 
 
